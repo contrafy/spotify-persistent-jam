@@ -36,7 +36,7 @@ This is **not** a Spotify Jam session. It uses official Spotify Web API endpoint
 ### 1. Clone and install
 
 ```bash
-git clone git@github.com:contrafy/spotify-persistent-jam.git
+git clone https://github.com/contrafy/spotify-persistent-jam.git
 cd spotify-persistent-jam
 bun install
 ```
